@@ -28,4 +28,6 @@
     - 4. Stuck?:
        - Debug: Go step by step through your solution trying to find where you went wrong. Programmers call this debugging
        - Reassess: Take a step back. Look at the problem from another perspective. Is there anything that can be abstracted to a more general approach?
-       - Research: Ahh, good ol’ Google. You read that right. No matter what problem you have, someone has probably solved it. Find that person/ solution. In fact, do this even if you solved the problem! (You can learn a lot from other people’s solutions).
+       - Research: Ahh, good ol’ Google. You read that right. No matter what problem you have,
+ someone has probably solved it.
+ Find that person/ solution. In fact, do this even if you solved the problem! (You can learn a lot from other people’s solutions).
